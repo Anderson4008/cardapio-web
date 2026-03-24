@@ -1,0 +1,61 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+
+header {
+    background-color: tomato;
+    color: yellow;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.banner {
+    background-image: url('imagens/download\ \(1\).jpg');
+    background-color: chocolate;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: aliceblue;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.banner-content {
+    width: 80%;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.banner p {
+    font-size: 1,2rem;
+    margin-bottom: 1rem;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    background-color: chartreuse;
+}
+
+nav a:hover {
+    background-color: aqua;
+}
+
+main {
+    width: 80%;
+    margin: 2rem auto;
+}
+
+.categoria {
+    margin-bottom: 2rem;
+}
