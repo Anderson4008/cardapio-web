@@ -1,0 +1,115 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+header {
+    background-color: tomato;
+    color: yellow;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.banner {
+    background-image: url('imagens/download.jpg');
+    background-color: chocolate;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: aliceblue;
+}
+.banner-content {
+    width: 50%;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.banner p {
+    font-size: 1,2rem;
+    margin-bottom: 1rem;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    background-color: brown;
+}
+
+nav a:hover {
+    background-color: aqua;
+}
+
+main {
+    width: 80%;
+    margin: 2rem auto;
+}
+
+.Produto {
+    background-color: #ffff;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    text-align: center;
+}
+
+.produto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.preco {
+    color: black;
+    margin-bottom: 1rem;
+
+    .Adicionar {
+        background-color: blueviolet;
+        color: #ffff;
+        border: none;
+        padding: 0.5rem, 1rem;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    #pedido {
+        background-color: #ecc38c;
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    #Lista-pedido {
+        list-style: none;
+        padding: 0;
+    }
+
+    #finaliza-pedido {
+        background-color: #cfa76b;
+        border: none;
+        color: #ffffff;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    #Contato {
+        text-align: center;
+        margin-top: 2rem;
+    }
+}
